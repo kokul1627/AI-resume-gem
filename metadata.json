@@ -1,0 +1,5 @@
+{
+  "name": "AI Resume Tracker",
+  "description": "An intelligent system to automatically evaluate and score a candidate's resume against a job description, with a special emphasis on NLP expertise. It provides a detailed comparison, a final weighted score, and justifications for each section.",
+  "requestFramePermissions": []
+}
